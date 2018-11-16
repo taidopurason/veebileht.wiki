@@ -1,7 +1,7 @@
 Wiki
 ======
 
-####Tiimiliikmed: Juri Volodin, Taido Purason, Eduard Rudi.
+#### Tiimiliikmed: Juri Volodin, Taido Purason, Eduard Rudi.
 
 Meie veebilehe teema on BZ reaktsiooni kohta. Meil on JS, mis illustreerib seda ning lehed, kus tutvustatakse, mis see on.
 
