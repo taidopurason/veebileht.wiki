@@ -1,5 +1,5 @@
 ### [TAIDO PURASON](https://github.com/taidopurason)
-JS + avaleht, projekti üldine disain
+JS/algoritm + avaleht, projekti üldine disain
 
 ***
 
