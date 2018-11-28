@@ -30,15 +30,6 @@ _kus A, B, C on mingid reaktsioonis esinevad ained, mille kontsentratsioonid on 
 
 _kus k<sub>n</sub> tähistab vastava reaktsiooni kiiruskonstanti, mida saab kasutaja lehel ka muuta. Visuaalselt reaalsusega kõige sarnasema tulemuse annavad väärtused k<sub>1</sub> = 1.2, k<sub>2</sub> = 1, k<sub>3</sub> = 1._
 
-Algoritmis on igal pikslil oma [A], [B] ja [C] väärtused, mis esialgu genereeritakse juhuslikult, kuid hiljem tekib eelpool näidatud reeglite kaudu juhuslikkusest tegelikule reaktsioonile sarnane pilt. Et saada järgmise kaadri (ajahetk t+1) pilt võetakse pikslile vastavaks kontsentratsiooniks ajahetkel t selle piksli ja tema 3x3 ümbruse kontsentratsioonide keskmine (tähistame a, b, c) ja viiakse arvutused läbi selle väärtusega.
-
-Uus valem näeks välja järgmine:
-
-[A]<sub>t+1</sub> = a<sub>t</sub> + b<sub>t</sub>⋅k<sub>1</sub> - c<sub>t</sub>⋅k<sub>3</sub>
-
-[B]<sub>t+1</sub> = b<sub>t</sub> + c<sub>t</sub>⋅k<sub>2</sub> - a<sub>t</sub>⋅k<sub>1</sub>
-
-[C]<sub>t+1</sub> = c<sub>t</sub> + a<sub>t</sub>⋅k<sub>3</sub> - b<sub>t</sub>⋅k<sub>2</sub>
 
 #### ALLIKAS
 [Turner, A.; (2009) A simple model of the Belousov-Zhabotinsky reaction from first principles](http://discovery.ucl.ac.uk/17241/)
