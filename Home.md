@@ -22,11 +22,11 @@ Kuigi reaktsiooni tegelik mehhanism on väga keeruline, koosnedes 80 sammust, an
 _kus A, B, C on mingid reaktsioonis esinevad ained, mille kontsentratsioonid on antud kujul [A], [B], [C]._
 
 #### Ajahetkel t+1 kontsentratsioonide leidmine:
-[A]<sub>t+1</sub> = [A]<sub>t</sub> + [B]<sub>t</sub>⋅k<sub>1</sub> - [C]<sub>t</sub>⋅k<sub>3</sub>
+[A]<sub>t+1</sub> = [A]<sub>t</sub> + [A]<sub>t</sub>⋅([B]<sub>t</sub>⋅k<sub>1</sub> - [C]<sub>t</sub>⋅k<sub>3</sub>)
 
-[B]<sub>t+1</sub> = [B]<sub>t</sub> + [C]<sub>t</sub>⋅k<sub>2</sub> - [A]<sub>t</sub>⋅k<sub>1</sub>
+[B]<sub>t+1</sub> = [B]<sub>t</sub> + [A]<sub>t</sub>⋅([C]<sub>t</sub>⋅k<sub>2</sub> - [A]<sub>t</sub>⋅k<sub>1</sub>)
 
-[C]<sub>t+1</sub> = [C]<sub>t</sub> + [A]<sub>t</sub>⋅k<sub>3</sub> - [B]<sub>t</sub>⋅k<sub>2</sub>
+[C]<sub>t+1</sub> = [C]<sub>t</sub> + [A]<sub>t</sub>⋅([A]<sub>t</sub>⋅k<sub>3</sub> - [B]<sub>t</sub>⋅k<sub>2</sub>)
 
 _kus k<sub>n</sub> tähistab vastava reaktsiooni kiiruskonstanti, mida saab kasutaja lehel ka muuta. Reaalsusega visuaalselt kõige sarnasema tulemuse annavad väärtused k<sub>1</sub> = 1.2, k<sub>2</sub> = 1, k<sub>3</sub> = 1._
 
